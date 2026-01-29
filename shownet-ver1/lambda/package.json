@@ -1,0 +1,12 @@
+{
+  "name": "shownet-lambdas",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.540.0",
+    "@aws-sdk/lib-dynamodb": "^3.540.0",
+    "@aws-sdk/client-s3": "^3.540.0",
+    "qrcode": "^1.5.3",
+    "uuid": "^9.0.1"
+  }
+}
